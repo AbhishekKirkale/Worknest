@@ -6,13 +6,13 @@
 Tum already yahan ho (good):
 
 ```
-C:\Users\rahul\Music\second sem project\worknest\React Frontend>
+C:\Users\abhi\Music\second sem project\worknest\React Frontend>
 ```
 
 Agar nahi ho, to:
 
 ```bash
-cd "C:\Users\rahul\Music\second sem project\worknest\React Frontend"
+cd "C:\Users\abhi\Music\second sem project\worknest\React Frontend"
 ```
 
 ---
